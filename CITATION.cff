@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+authors:
+  - family-names: Vega Becerra
+    given-names: Jaime Andrés
+    affiliation: Independent researcher, Argentina
+    orcid: https://orcid.org/0000-0002-0558-6114
+message: "If you use this software, please cite the K-SUSTAIN initial open demonstration."
+title: "K-SUSTAIN: Temporal Sustainability of Agricultural Management Zones"
+url: "https://github.com/AgroQuant-Research-Group/K-SUSTAIN"
+version: 0.1.0
+date-released: 2026-12-22
+type: software
+abstract: "Independent bilingual scientific software demonstration for exploring illustrative temporal differences between adjacent agricultural management classes using invented synthetic data."
+license: MIT

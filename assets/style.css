@@ -1,0 +1,6 @@
+:root { color-scheme: dark; }
+.stApp { background:#080B0A; color:#EFF6F0; }
+[data-testid="stSidebar"] { background:#0D1210; border-right:1px solid #26332D; }
+[data-testid="stMetric"] { background:#111816; border:1px solid #26332D; padding:1rem; border-radius:12px; }
+.ks-brand { color:#73E2A5; font-size:1.25rem; font-weight:750; letter-spacing:.08em; }
+.ks-banner { background:#111816; border:1px solid #73E2A5; color:#73E2A5; padding:.65rem 1rem; border-radius:10px; font-size:.8rem; font-weight:700; letter-spacing:.04em; }
