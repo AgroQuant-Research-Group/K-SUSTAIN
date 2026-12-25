@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 authors:
   - family-names: Vega Becerra
-    given-names: Jaime Andrés
+    given-names: Andrés
     affiliation: Independent researcher, Argentina
     orcid: https://orcid.org/0000-0002-0558-6114
 message: "If you use this software, please cite the K-SUSTAIN initial open demonstration."
